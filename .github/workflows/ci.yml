@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: ["claude/**"]
+  schedule:
+    # Mondays: reports new vulnerabilities even without an update
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_PUBLIC_DOMAIN: example.com
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm audit --omit=dev --audit-level=high
+      # Sample content instead of Airtable: pull requests get no secrets
+      - run: node tests/fixture.mjs
+      - run: npm run build
+      - run: npm run optimize-images
+      - name: Smoke test against the export
+        run: |
+          npx --yes serve@14 out -l 3114 > serve.log 2>&1 &
+          for i in $(seq 1 30); do curl -s -o /dev/null localhost:3114/ && break; sleep 1; done
+          bash scripts/smoke.sh http://localhost:3114
