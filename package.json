@@ -18,7 +18,7 @@
     "next-image-export-optimizer": "^1",
     "next-plausible": "^3.12.5",
     "react": "18",
-    "react-dom": "18",
+    "react-dom": "19",
     "zustand": "^4"
   },
   "devDependencies": {
@@ -26,7 +26,7 @@
     "@types/lodash.debounce": "^4",
     "@types/node": "^22",
     "@types/react": "^18",
-    "@types/react-dom": "^18",
+    "@types/react-dom": "^19",
     "airtable": "^0.12",
     "dotenv": "^16",
     "geolib": "^3",
