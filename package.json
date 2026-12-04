@@ -30,7 +30,7 @@
     "airtable": "^0.12",
     "dotenv": "^16",
     "geolib": "^3",
-    "sass": "^1.79.4",
+    "sass": "^1.108.2",
     "typescript": "^5"
   }
 }
