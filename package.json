@@ -28,7 +28,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "airtable": "^0.12",
-    "dotenv": "^16",
+    "dotenv": "^18",
     "geolib": "^4",
     "sass": "^1.108.2",
     "typescript": "^7"
