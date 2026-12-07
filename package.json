@@ -13,13 +13,13 @@
   "dependencies": {
     "clsx": "^2.1.1",
     "lodash.debounce": "^4",
-    "lucide-react": "^0",
+    "lucide-react": "^1",
     "next": "16",
     "next-image-export-optimizer": "^1",
     "next-plausible": "^3.12.5",
     "react": "19",
     "react-dom": "19",
-    "zustand": "^4"
+    "zustand": "^5"
   },
   "devDependencies": {
     "@types/apple-mapkit-js-browser": "^5",
@@ -28,7 +28,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "airtable": "^0.12",
-    "dotenv": "^16",
+    "dotenv": "^18",
     "geolib": "^4",
     "sass": "^1.108.2",
     "typescript": "^7"
