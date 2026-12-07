@@ -19,7 +19,7 @@
     "next-plausible": "^3.12.5",
     "react": "19",
     "react-dom": "19",
-    "zustand": "^4"
+    "zustand": "^5"
   },
   "devDependencies": {
     "@types/apple-mapkit-js-browser": "^5",
