@@ -24,7 +24,7 @@
   "devDependencies": {
     "@types/apple-mapkit-js-browser": "^5",
     "@types/lodash.debounce": "^4",
-    "@types/node": "^22",
+    "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "airtable": "^0.12",
