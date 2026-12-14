@@ -24,13 +24,13 @@
   "devDependencies": {
     "@types/apple-mapkit-js-browser": "^5",
     "@types/lodash.debounce": "^4",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "airtable": "^0.12",
     "dotenv": "^18",
     "geolib": "^4",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "typescript": "^7"
   }
 }
